@@ -1,1 +1,1 @@
-print("the chess")
+print("chess the")
